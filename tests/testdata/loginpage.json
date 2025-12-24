@@ -1,0 +1,8 @@
+{
+
+    "validusername":"Admin",
+    "validPassword":"admin123",
+    
+    "inValidusername":"test",
+    "inValidPassword":"test123"
+}
